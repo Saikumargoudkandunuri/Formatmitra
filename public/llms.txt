@@ -1,0 +1,105 @@
+# FormatMitra (formatmitra.dpdns.org)
+
+> FormatMitra offers 81 free, no-login, 100% browser-local PDF, document, image, spreadsheet, data, Indian exam upload, audio, and video conversion tools. Every file is processed inside the user's browser with zero server uploads.
+
+## Core Guarantees
+- **100% Free Forever**: No subscriptions, watermarks, daily limits, or login walls.
+- **Zero Server Uploads**: Built on PDF-lib, PDF.js, SheetJS, Mammoth, JSZip, HTML5 Canvas, and Web Audio API.
+- **Indian Exam Portal Presets**: Exact KB limits for SSC, UPSC, IBPS, GATE, and PAN portals (20 KB, 50 KB, 100 KB, 200 KB).
+
+## All 81 Dedicated Tool URLs
+- [Merge PDF (PDFs -> PDF)](https://formatmitra.dpdns.org/merge-pdf): Combine multiple PDF documents in the exact order you want.
+- [Split PDF (PDF -> PDF/ZIP)](https://formatmitra.dpdns.org/split-pdf): Split a PDF by custom page ranges, fixed intervals, or individual pages.
+- [Organize PDF (PDF -> PDF)](https://formatmitra.dpdns.org/organize-pdf): Visually reorder, rotate, duplicate, or remove pages in a thumbnail grid.
+- [Extract Pages (PDF -> PDF)](https://formatmitra.dpdns.org/extract-pages): Pull specific pages or ranges from a PDF into a clean standalone document.
+- [Delete PDF Pages (PDF -> PDF)](https://formatmitra.dpdns.org/delete-pages): Remove unwanted, blank, or sensitive pages from any PDF in seconds.
+- [Alternate & Mix PDF (2 PDFs -> PDF)](https://formatmitra.dpdns.org/alternate-mix-pdf): Interleave odd and even scanned pages from two PDFs into proper order.
+- [Split Pages in Half (Spread -> PDF)](https://formatmitra.dpdns.org/split-pdf-in-half): Cut double-page book scans or spreads vertically or horizontally into single pages.
+- [Split PDF by Size (PDF -> ZIP)](https://formatmitra.dpdns.org/split-pdf-by-size): Automatically divide a large PDF into smaller parts under a target KB or MB limit.
+- [Compress PDF (PDF -> Small PDF)](https://formatmitra.dpdns.org/compress-pdf): Shrink PDF file size with presets or an exact target KB limit in your browser.
+- [Compress PDF to 100 KB (PDF -> ≤100 KB)](https://formatmitra.dpdns.org/compress-pdf-to-100kb): Shrink certificates, marksheets, and forms under 100 KB for SSC, UPSC & govt portals.
+- [Compress PDF to 200 KB (PDF -> ≤200 KB)](https://formatmitra.dpdns.org/compress-pdf-to-200kb): Optimize multi-page admission forms and documents cleanly under 200 KB.
+- [Grayscale PDF (Color PDF -> B&W PDF)](https://formatmitra.dpdns.org/grayscale-pdf): Convert color PDFs to crisp black-and-white grayscale for printing and smaller size.
+- [Flatten PDF (Form PDF -> Static PDF)](https://formatmitra.dpdns.org/flatten-pdf): Lock form fields and annotations into static, non-editable PDF pages.
+- [Repair PDF (PDF -> Fixed PDF)](https://formatmitra.dpdns.org/repair-pdf): Rebuild damaged PDF cross-reference tables and recover readable pages.
+- [Deskew PDF (Scan PDF -> Clean PDF)](https://formatmitra.dpdns.org/deskew-pdf): Straighten crooked scanned PDF pages with precision angle correction.
+- [PDF to Word (PDF -> DOCX)](https://formatmitra.dpdns.org/pdf-to-word): Convert selectable PDF documents into editable Word (.docx) files locally.
+- [PDF to Excel (PDF -> XLSX)](https://formatmitra.dpdns.org/pdf-to-excel): Extract tabular rows and columns from PDFs into editable Excel (.xlsx) spreadsheets.
+- [PDF to PowerPoint (PDF -> PPTX)](https://formatmitra.dpdns.org/pdf-to-powerpoint): Turn every PDF page into a crisp presentation slide in a .pptx deck.
+- [PDF to JPG (PDF -> JPG)](https://formatmitra.dpdns.org/pdf-to-jpg): Render every PDF page as a sharp JPG image—download individually or as a ZIP.
+- [PDF to PNG (PDF -> PNG)](https://formatmitra.dpdns.org/pdf-to-png): Export lossless, artifact-free PNG images from every page of your PDF.
+- [PDF to Text (PDF -> TXT)](https://formatmitra.dpdns.org/pdf-to-text): Extract clean, readable plain text (.txt) from PDFs with one-click copy.
+- [PDF to Markdown (PDF -> MD)](https://formatmitra.dpdns.org/pdf-to-markdown): Convert PDFs into structured Markdown (.md) with headings for docs and LLMs.
+- [JPG / PNG / WebP to PDF (IMG -> PDF)](https://formatmitra.dpdns.org/jpg-to-pdf): Combine photos and screenshots into one cleanly formatted PDF document.
+- [Word to PDF (DOCX -> PDF)](https://formatmitra.dpdns.org/word-to-pdf): Convert .docx Word documents into clean, paginated A4 or Letter PDFs.
+- [Excel to PDF (XLSX/CSV -> PDF)](https://formatmitra.dpdns.org/excel-to-pdf): Convert .xlsx, .xls, and .csv spreadsheets into readable multi-page table PDFs.
+- [HTML / Text to PDF (HTML/MD -> PDF)](https://formatmitra.dpdns.org/html-to-pdf): Turn pasted HTML, Markdown, or plain text into a paginated PDF document.
+- [Edit PDF (PDF -> Edited PDF)](https://formatmitra.dpdns.org/edit-pdf): Click existing PDF text to edit in place, whiteout, add links, fillable forms, images, signatures & shapes.
+- [Rotate PDF (PDF -> Rotated)](https://formatmitra.dpdns.org/rotate-pdf): Permanently rotate all pages or selected pages by 90°, 180°, or 270°.
+- [Crop PDF (PDF -> Cropped)](https://formatmitra.dpdns.org/crop-pdf): Trim excess white margins or headers from PDF pages with live visual preview.
+- [Resize PDF Pages (PDF -> A4/Letter)](https://formatmitra.dpdns.org/resize-pdf): Standardize mixed PDF page sizes to uniform A4, Letter, Legal, or A3 dimensions.
+- [Watermark PDF (PDF -> Stamped)](https://formatmitra.dpdns.org/watermark-pdf): Stamp customizable text watermarks with opacity, color, and angle controls.
+- [Add Page Numbers (PDF -> Numbered)](https://formatmitra.dpdns.org/page-numbers): Insert clean page numbering at any corner or footer with custom formatting.
+- [Header & Footer (PDF -> Formatted)](https://formatmitra.dpdns.org/header-footer): Add custom left, center, and right headers and footers across all PDF pages.
+- [Bates Numbering (PDF -> Bates PDF)](https://formatmitra.dpdns.org/bates-numbering): Stamp sequential legal Bates prefixes, zero-padded IDs, and suffixes across PDFs.
+- [N-Up PDF (Multiple Pages/Sheet) (PDF -> N-Up PDF)](https://formatmitra.dpdns.org/nup-pdf): Arrange 2 or 4 PDF pages per sheet for compact handouts and ink-saving printing.
+- [Edit PDF Metadata (PDF -> Meta PDF)](https://formatmitra.dpdns.org/edit-metadata): View, edit, or strip PDF Title, Author, Subject, Keywords, and Producer tags.
+- [Sign PDF (PDF -> Signed PDF)](https://formatmitra.dpdns.org/sign-pdf): Draw, type, or upload your signature and place it visually on any PDF page.
+- [Redact PDF (PDF -> Redacted)](https://formatmitra.dpdns.org/redact-pdf): Permanently black out confidential details by burning redactions into page pixels.
+- [Compare PDF (2 PDFs -> Diff)](https://formatmitra.dpdns.org/compare-pdf): Spot added, removed, and unchanged lines between two versions of a PDF.
+- [Fill PDF Forms (Form PDF -> Filled PDF)](https://formatmitra.dpdns.org/fill-pdf-forms): Detect and fill interactive PDF AcroForm text inputs and checkboxes locally.
+- [Extract Images & Text (PDF -> ZIP)](https://formatmitra.dpdns.org/extract-pdf-data): Bundle a PDF’s extracted text, metadata summary, and rendered page images in one ZIP.
+- [Image Compressor (IMG -> Small IMG)](https://formatmitra.dpdns.org/compress-image): Compress JPG, PNG, and WebP images with quality slider or exact target KB.
+- [Compress Image to 20 KB (IMG -> ≤20 KB)](https://formatmitra.dpdns.org/compress-image-to-20kb): Resize and compress photos or signatures strictly under 20 KB for exam portals.
+- [Compress Photo to 50 KB (Photo -> ≤50 KB)](https://formatmitra.dpdns.org/compress-photo-to-50kb): Optimize passport photos and ID scans cleanly between 20 KB and 50 KB.
+- [Passport-Size Photo Maker (Photo -> Passport)](https://formatmitra.dpdns.org/passport-photo-maker): Create official Indian, US, or Visa passport photos plus printable A4 / 4×6 sheets.
+- [Signature Resizer (Sign -> ≤20 KB)](https://formatmitra.dpdns.org/signature-resizer): Resize handwritten signatures to exact exam dimensions (140×60, 200×80) & ≤ 20 KB.
+- [WebP / PNG / JPG Converter (IMG -> PNG/JPG)](https://formatmitra.dpdns.org/convert-image): Convert images seamlessly between WebP, PNG, and JPG locally with quality control.
+- [Remove Image Background (IMG -> PNG)](https://formatmitra.dpdns.org/remove-background): Remove solid or studio backdrops into clean transparent PNGs locally in-browser.
+- [QR Code Generator (Text/UPI -> PNG/SVG)](https://formatmitra.dpdns.org/qr-code-generator): Generate crisp high-resolution QR codes for URLs, UPI, Wi-Fi, or text in PNG & SVG.
+- [Audio Compressor (Audio -> Small WAV)](https://formatmitra.dpdns.org/compress-audio): Shrink MP3, WAV, M4A, and OGG audio files locally via Web Audio resampling.
+- [Video Compressor (Video -> WebM)](https://formatmitra.dpdns.org/compress-video): Reduce MP4 and WebM video file sizes locally by tuning resolution and bitrate.
+- [Video to Audio (MP4/WebM -> WAV)](https://formatmitra.dpdns.org/video-to-audio): Extract clean audio tracks from MP4, WebM, or MOV videos into downloadable WAV.
+- [Audio to WAV (MP3/OGG -> WAV)](https://formatmitra.dpdns.org/audio-to-wav): Convert MP3, OGG, M4A, AAC, and FLAC recordings into lossless 16-bit PCM WAV.
+- [WebP to PNG (WEBP -> PNG)](https://formatmitra.dpdns.org/webp-to-png): Convert WebP images into lossless, transparent PNG files instantly in your browser.
+- [WebP to JPG (WEBP -> JPG)](https://formatmitra.dpdns.org/webp-to-jpg): Convert WebP photos to universally compatible JPG images with white backdrop flattening.
+- [PNG to JPG (PNG -> JPG)](https://formatmitra.dpdns.org/png-to-jpg): Convert heavy PNG screenshots and graphics into lightweight JPG images locally.
+- [JPG to PNG (JPG -> PNG)](https://formatmitra.dpdns.org/jpg-to-png): Convert JPG or JPEG photographs into lossless PNG format locally without quality loss.
+- [PNG to WebP (PNG -> WEBP)](https://formatmitra.dpdns.org/png-to-webp): Convert PNG assets into next-gen WebP images with transparency for faster Core Web Vitals.
+- [JPG to WebP (JPG -> WEBP)](https://formatmitra.dpdns.org/jpg-to-webp): Convert JPG photos into modern WebP images that load 30%–50% faster on websites.
+- [SVG to PNG (SVG -> PNG)](https://formatmitra.dpdns.org/svg-to-png): Rasterize scalable SVG vector logos and icons into sharp 1×–4× retina PNG images.
+- [Image to ICO Favicon (PNG/JPG -> ICO)](https://formatmitra.dpdns.org/image-to-ico): Convert any PNG, JPG, or WebP logo into a real multi-size Windows & web favicon.ico.
+- [Excel to CSV (XLSX -> CSV)](https://formatmitra.dpdns.org/excel-to-csv): Convert .xlsx and .xls Excel workbooks into clean UTF-8 CSV spreadsheets locally.
+- [CSV to Excel (CSV -> XLSX)](https://formatmitra.dpdns.org/csv-to-excel): Convert raw .csv files into formatted Microsoft Excel (.xlsx) workbooks instantly.
+- [JSON to CSV (JSON -> CSV)](https://formatmitra.dpdns.org/json-to-csv): Convert JSON arrays and API payloads into clean spreadsheet-ready CSV tables.
+- [CSV to JSON (CSV -> JSON)](https://formatmitra.dpdns.org/csv-to-json): Parse CSV tables into clean, pretty-printed or minified JSON arrays locally.
+- [Excel to JSON (XLSX -> JSON)](https://formatmitra.dpdns.org/excel-to-json): Extract rows from .xlsx and .xls spreadsheets into structured JSON arrays locally.
+- [JSON to Excel (JSON -> XLSX)](https://formatmitra.dpdns.org/json-to-excel): Turn JSON datasets and API responses into native Microsoft Excel (.xlsx) workbooks.
+- [XML to JSON (XML -> JSON)](https://formatmitra.dpdns.org/xml-to-json): Transform XML feeds, sitemaps, and configuration files into structured JSON locally.
+- [Word to HTML (DOCX -> HTML)](https://formatmitra.dpdns.org/word-to-html): Convert .docx Microsoft Word documents into clean semantic HTML5 web pages locally.
+- [Word to Text (DOCX -> TXT)](https://formatmitra.dpdns.org/word-to-text): Extract clean UTF-8 plain text (.txt) from Microsoft Word .docx documents locally.
+- [Markdown to HTML (MD -> HTML)](https://formatmitra.dpdns.org/markdown-to-html): Compile Markdown (.md) notes and README files into clean styled HTML5 pages.
+- [Files to ZIP Archive (FILES -> ZIP)](https://formatmitra.dpdns.org/files-to-zip): Compress and bundle any multiple documents, photos, or data files into one .zip locally.
+- [Name & Date on Photo (Photo -> Name+Date JPG)](https://formatmitra.dpdns.org/name-date-on-photo): Add official white bottom strip with candidate name and Date of Photo (DOP) for SSC, UPSC & NEET.
+- [Photo + Signature Joiner (Photo+Sign -> Combined JPG)](https://formatmitra.dpdns.org/photo-signature-joiner): Combine passport photo and handwritten signature into one clean image (stacked or side-by-side).
+- [Image to Text (OCR) (IMG -> TXT/DOCX)](https://formatmitra.dpdns.org/image-to-text-ocr): Extract editable English & Hindi text from photos, screenshots, and receipts locally in your browser.
+- [Scanned PDF to Text (OCR) (Scan PDF -> TXT/DOCX)](https://formatmitra.dpdns.org/pdf-to-text-ocr): Run local OCR on scanned or image-only PDFs in English & Hindi and export to TXT or Word.
+- [ATS Resume Builder (Form -> Resume PDF)](https://formatmitra.dpdns.org/resume-builder): Create a clean, recruiter-approved ATS-friendly Resume PDF with live A4 preview and zero watermark.
+- [Indian Biodata Maker (Form -> Biodata PDF)](https://formatmitra.dpdns.org/biodata-maker): Design a clean, respectful Marriage or Job Biodata PDF with optional photo frame and instant export.
+- [GST Invoice Generator (Form -> Invoice PDF)](https://formatmitra.dpdns.org/invoice-generator): Generate professional GST / Freelance Invoice PDFs with auto CGST/SGST/IGST math and UPI footer.
+- [Bulk Image Converter (20+) (20+ IMGs -> ZIP)](https://formatmitra.dpdns.org/bulk-image-converter): Convert, resize, and compress 20+ JPG, PNG, or WebP images at once and download a single ZIP.
+- [Bulk PDF Compressor (Multi PDFs -> ZIP)](https://formatmitra.dpdns.org/bulk-pdf-compressor): Compress multiple PDF files at once locally with uniform quality or KB targets and export 1 ZIP.
+
+## Practical Guides
+- [How to Compress a PDF Under 100 KB for SSC, UPSC & Government Forms](https://formatmitra.dpdns.org/guides/compress-pdf-to-100kb-for-ssc-upsc-exams): Government recruitment portals reject oversized PDFs immediately. Learn how to hit 100 KB cleanly while keeping roll numbers and stamps readable.
+- [How to Convert PDF to Word Without Uploading Confidential Files](https://formatmitra.dpdns.org/guides/pdf-to-word-without-uploading-sensitive-documents): Traditional online converters upload your contracts and resumes to remote cloud servers. Discover how local browser conversion eliminates privacy risk.
+- [Complete Photo & Signature Size Guide for Indian Competitive Exams](https://formatmitra.dpdns.org/guides/indian-exam-photo-signature-size-specifications): Stop guessing pixel sizes and KB limits. Use this clean specification reference for SSC, UPSC, IBPS, GATE, and PAN card uploads.
+- [Advanced PDF Workflows: Duplex Alternate-Mix, Split Spreads & Bates Numbering](https://formatmitra.dpdns.org/guides/duplex-scanning-alternate-mix-and-bates-numbering): Go beyond basic merging. Learn three time-saving document workflows used by legal teams, researchers, and busy offices.
+- [How to Compress Large Videos & Voice Recordings Without Uploading](https://formatmitra.dpdns.org/guides/compress-audio-and-video-locally-without-uploads): Uploading a 100 MB video to an online compressor wastes data and time. Learn how to shrink audio and video right inside your browser.
+- [Preparing Print-Ready PDFs: Crop, Resize to A4 & N-Up Handouts](https://formatmitra.dpdns.org/guides/prepare-clean-print-ready-pdfs-resize-crop-nup): Three quick local steps to turn mismatched lecture slides and mixed-size PDFs into clean, ink-saving print packets.
+
+## Trust & Legal
+- [About FormatMitra](https://formatmitra.dpdns.org/about)
+- [Privacy Policy](https://formatmitra.dpdns.org/privacy-policy)
+- [Terms of Service](https://formatmitra.dpdns.org/terms)
+- [Contact](https://formatmitra.dpdns.org/contact)

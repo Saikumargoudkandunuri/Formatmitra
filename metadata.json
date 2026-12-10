@@ -1,0 +1,8 @@
+{
+  "name": "FormatMitra",
+  "description": "Free browser-local PDF, image, audio, and video toolkit. Merge, split, compress, convert, sign, and edit files with zero uploads and no registration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

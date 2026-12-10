@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FormatMitra – 81 Free Private PDF, Exam, OCR &amp; File Converters</title>
+    <meta
+      name="description"
+      content="81 free browser-local tools: PDF editor, exam photo name/date &amp; signature joiner, local OCR, Resume/Biodata/Invoice PDF makers, bulk converter, and media tools. Zero uploads."
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#FAFAFA" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0B0F19" media="(prefers-color-scheme: dark)" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="FormatMitra" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="canonical" href="https://formatmitra.dpdns.org/" />
+
+    <!-- OpenGraph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="FormatMitra" />
+    <meta property="og:title" content="FormatMitra – 81 Free Private PDF, Exam, OCR &amp; File Converters" />
+    <meta
+      property="og:description"
+      content="81 free browser-local tools for PDF, exam photos, OCR text extraction, Resume/Biodata/Invoice PDFs, bulk conversion, audio, and video. Files never leave your device."
+    />
+    <meta property="og:url" content="https://formatmitra.dpdns.org/" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="FormatMitra – 81 Free Private PDF, Exam, OCR &amp; File Converters" />
+    <meta
+      name="twitter:description"
+      content="81 free browser-local tools for PDF, exam photos, OCR text extraction, Resume/Biodata/Invoice PDFs, bulk conversion, audio, and video. Files never leave your device."
+    />
+
+    <!-- Typography: Plus Jakarta Sans (Display) + DM Sans (Body) + JetBrains Mono (Data) + Noto Sans Devanagari (Hindi Exam UI) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent dark-mode flash before React mounts -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('fm_theme_v1');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Base Structured Data -->
+    <script type="application/ld+json" id="fm-base-jsonld">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "name": "FormatMitra",
+            "url": "https://formatmitra.dpdns.org/"
+          },
+          {
+            "@type": "WebApplication",
+            "name": "FormatMitra",
+            "url": "https://formatmitra.dpdns.org/",
+            "applicationCategory": "UtilitiesApplication",
+            "operatingSystem": "All",
+            "isAccessibleForFree": true,
+            "browserRequirements": "Requires modern web browser with JavaScript enabled",
+            "description": "81 free browser-local PDF, exam photo, OCR, document builder, bulk converter, image, data, audio, and video tools with zero server uploads.",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "INR"
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-[#FAFAFA] dark:bg-[#0B0F19] text-[#09090B] dark:text-[#F3F4F6] antialiased selection:bg-blue-100 selection:text-blue-900 dark:selection:bg-blue-900/50 dark:selection:text-blue-100">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

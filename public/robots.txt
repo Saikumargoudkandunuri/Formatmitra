@@ -1,0 +1,27 @@
+User-agent: *
+Allow: /
+
+# Search & Generative AI Answer Engines (SEO / GEO / AEO)
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://formatmitra.dpdns.org/sitemap.xml
+# LLMs & GEO index: https://formatmitra.dpdns.org/llms.txt
