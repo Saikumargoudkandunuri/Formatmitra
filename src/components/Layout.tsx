@@ -106,11 +106,11 @@ export function Layout({ children }: { children: ReactNode }) {
     slugs.map((s) => TOOL_BY_SLUG[s]).filter((t): t is ToolSpec => Boolean(t));
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#FAFAFA] dark:bg-[#0B0F19] text-[#09090B] dark:text-[#F3F4F6] transition-colors duration-150">
+    <div className="fm-app min-h-screen flex flex-col bg-[#FAFAFA] dark:bg-[#0B0F19] text-[#09090B] dark:text-[#F3F4F6] transition-colors duration-150">
       {/* Exact 3-Zone Top Bar Contract with Interactive Mega-Menu Submenus */}
       <header
         ref={headerRef}
-        className="sticky top-0 z-40 bg-white/95 dark:bg-[#0F1524]/95 backdrop-blur-sm border-b border-zinc-200 dark:border-zinc-800"
+        className="fm-header sticky top-0 z-40 bg-white/95 dark:bg-[#0F1524]/95 backdrop-blur-sm border-b border-zinc-200 dark:border-zinc-800"
       >
         <div className="max-w-6xl mx-auto px-4 sm:px-6 h-14 sm:h-16 flex items-center justify-between gap-4">
           {/* Zone 1: Single brand wordmark */}
