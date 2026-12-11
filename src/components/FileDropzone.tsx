@@ -97,7 +97,7 @@ export function FileDropzone({
           <button
             type="button"
             onClick={() => inputRef.current?.click()}
-            className="px-5 py-2.5 text-sm font-semibold text-white bg-red-600 rounded-lg hover:bg-red-700 transition-colors whitespace-nowrap"
+            className="px-5 py-2.5 text-sm font-semibold fm-primary rounded-lg transition-colors whitespace-nowrap"
           >
             {files.length > 0 && multiple ? 'Add More Files' : files.length > 0 ? replaceButtonLabel : buttonLabel}
           </button>

@@ -90,3 +90,8 @@ html, .fm-app { background: var(--fm-paper); color: var(--fm-ink); }
 .fm-dropzone, [data-testid="home-drop-any-file"] { background: var(--fm-sage); border-color: var(--fm-accent); }
 .fm-dropzone-active { outline: 2px solid var(--fm-accent); outline-offset: 2px; }
 .fm-app :focus-visible { outline: 2px solid var(--fm-accent); outline-offset: 3px; }
+
+.fm-primary { color:#fff; background:#285c49; }
+.fm-primary:hover { background:#214b3c; }
+.fm-secondary { color:var(--fm-ink); background:var(--fm-panel); border-color:var(--fm-line); }
+.fm-secondary:hover { border-color:var(--fm-accent); }

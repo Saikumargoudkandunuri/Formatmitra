@@ -391,7 +391,7 @@ export function HomePage() {
                       <button
                         type="button"
                         onClick={() => dropInputRef.current?.click()}
-                        className="px-3.5 py-2 text-xs font-semibold text-blue-700 dark:text-blue-300 bg-blue-50 dark:bg-blue-950/60 border border-blue-200 dark:border-blue-800 rounded-lg hover:bg-blue-100 dark:hover:bg-blue-900/60 transition-colors whitespace-nowrap shrink-0"
+                        className="px-3.5 py-2 text-xs font-semibold fm-secondary border rounded-lg transition-colors whitespace-nowrap shrink-0"
                       >
                         Choose File(s)
                       </button>
@@ -561,7 +561,7 @@ export function HomePage() {
                     <button
                       type="submit"
                       data-testid="finder-go-btn"
-                      className="w-full h-10 inline-flex items-center justify-center gap-2 rounded-lg bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold transition-colors"
+                      className="w-full h-10 inline-flex items-center justify-center gap-2 rounded-lg fm-primary text-sm font-semibold transition-colors"
                     >
                       Open Matching Tool
                       <ArrowRight className="w-4 h-4" aria-hidden="true" />
