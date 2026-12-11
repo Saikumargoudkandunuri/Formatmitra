@@ -231,21 +231,20 @@ export function HomePage() {
   return (
     <div>
       {/* Hero Section: Balanced 2-Column Split — Left Search + Smart Drop, Right Guided Redirect Finder */}
-      <section className="bg-white dark:bg-[#0F1524] border-b border-zinc-200 dark:border-zinc-800">
+      <section className="fm-hero bg-white dark:bg-[#0F1524] border-b border-zinc-200 dark:border-zinc-800">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 pt-10 pb-12 sm:pt-14 sm:pb-14">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-stretch">
             {/* Left Column: Headline + Search + Drop-Any-File Auto-Router */}
             <div className="lg:col-span-7 flex flex-col justify-between">
               <div>
-                <p className="text-xs font-medium text-zinc-500 dark:text-zinc-400">
+                <p className="fm-kicker text-xs font-medium text-zinc-500 dark:text-zinc-400">
                   {TOOLS.length} free utilities · PDF, OCR, Exam Pack, Resume &amp; Invoice, Bulk Batch · Zero uploads
                 </p>
                 <h1 className="mt-3 font-display text-3xl sm:text-5xl font-bold tracking-tight text-zinc-950 dark:text-zinc-50 leading-[1.08]">
-                  Find your file tool in seconds—private in your browser.
+                  Free file tools that keep your files private.
                 </h1>
                 <p className="mt-4 text-base text-zinc-600 dark:text-zinc-400 leading-relaxed max-w-xl">
-                  Edit PDFs, extract text with local OCR, prepare SSC/UPSC photos, build resumes &amp;
-                  GST invoices, or convert 20+ images offline with zero uploads.
+                  Convert and compress files, edit PDFs, or prepare exam documents. Your files stay on your device.
                 </p>
 
                 {/* Instant Jump Search Bar with Live Dropdown Suggestions */}
@@ -392,7 +391,7 @@ export function HomePage() {
                       <button
                         type="button"
                         onClick={() => dropInputRef.current?.click()}
-                        className="px-3.5 py-2 text-xs font-semibold text-blue-700 dark:text-blue-300 bg-blue-50 dark:bg-blue-950/60 border border-blue-200 dark:border-blue-800 rounded-lg hover:bg-blue-100 dark:hover:bg-blue-900/60 transition-colors whitespace-nowrap shrink-0"
+                        className="px-3.5 py-2 text-xs font-semibold fm-secondary border rounded-lg transition-colors whitespace-nowrap shrink-0"
                       >
                         Choose File(s)
                       </button>
@@ -500,7 +499,7 @@ export function HomePage() {
             <div className="lg:col-span-5 flex flex-col">
               <div
                 data-testid="quick-converter-finder"
-                className="flex-1 rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-[#FAFAFA] dark:bg-zinc-900/70 p-5 sm:p-6 flex flex-col justify-between"
+                className="fm-finder flex-1 rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-[#FAFAFA] dark:bg-zinc-900/70 p-5 sm:p-6 flex flex-col justify-between"
               >
                 <div>
                   <div className="flex items-center gap-2 text-xs font-semibold text-blue-700 dark:text-blue-400">
@@ -562,7 +561,7 @@ export function HomePage() {
                     <button
                       type="submit"
                       data-testid="finder-go-btn"
-                      className="w-full h-10 inline-flex items-center justify-center gap-2 rounded-lg bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold transition-colors"
+                      className="w-full h-10 inline-flex items-center justify-center gap-2 rounded-lg fm-primary text-sm font-semibold transition-colors"
                     >
                       Open Matching Tool
                       <ArrowRight className="w-4 h-4" aria-hidden="true" />
@@ -814,7 +813,7 @@ export function HomePage() {
                 <Link
                   key={tool.slug}
                   to={`/${tool.slug}`}
-                  className={`group rounded-xl border border-zinc-200 dark:border-zinc-800 bg-[#FAFAFA] dark:bg-zinc-900/60 hover:bg-white dark:hover:bg-zinc-900 ${theme.cardHoverBorder} p-5 transition-colors`}
+                  className={`fm-tool-card group rounded-xl border border-zinc-200 dark:border-zinc-800 bg-[#FAFAFA] dark:bg-zinc-900/60 hover:bg-white dark:hover:bg-zinc-900 ${theme.cardHoverBorder} p-5 transition-colors`}
                 >
                   <div className="flex items-center justify-between text-xs text-zinc-500 dark:text-zinc-400 mb-3">
                     <span

@@ -50,3 +50,48 @@
     scroll-behavior: auto !important;
   }
 }
+
+/* Shared surfaces for the muted FormatMitra workspace. */
+:root {
+  --fm-ink: #1b2926;
+  --fm-muted: #3f5650;
+  --fm-paper: #f5f7f5;
+  --fm-panel: #fff;
+  --fm-sage: #e7efe9;
+  --fm-line: #d7e2db;
+  --fm-accent: #2e6550;
+  --fm-shadow: 0 1px 2px #14282009, 0 10px 30px #14282009;
+}
+html.dark {
+  --fm-ink: #eff7f2;
+  --fm-muted: #b8cec1;
+  --fm-paper: #101916;
+  --fm-panel: #18231f;
+  --fm-sage: #20342b;
+  --fm-line: #374b41;
+  --fm-accent: #a9d4bd;
+  --fm-shadow: 0 1px 2px #0004, 0 10px 30px #0002;
+}
+html, .fm-app { background: var(--fm-paper); color: var(--fm-ink); }
+.fm-header { background: var(--fm-panel); border-color: var(--fm-line); }
+.fm-hero {
+  background: radial-gradient(ellipse at 8% 0, var(--fm-sage), transparent 70%), var(--fm-paper);
+  border-color: var(--fm-line);
+}
+.fm-hero h1 { color: var(--fm-ink); max-width: 18ch; }
+.fm-kicker { color: var(--fm-muted); line-height: 1.55; }
+.fm-finder, .fm-workspace, .fm-tool-card {
+  background: var(--fm-panel);
+  border-color: var(--fm-line);
+  box-shadow: var(--fm-shadow);
+}
+.fm-finder { border-top: 3px solid var(--fm-accent); }
+.fm-tool-card:hover { background: var(--fm-panel); border-color: var(--fm-accent); }
+.fm-dropzone, [data-testid="home-drop-any-file"] { background: var(--fm-sage); border-color: var(--fm-accent); }
+.fm-dropzone-active { outline: 2px solid var(--fm-accent); outline-offset: 2px; }
+.fm-app :focus-visible { outline: 2px solid var(--fm-accent); outline-offset: 3px; }
+
+.fm-primary { color:#fff; background:#285c49; }
+.fm-primary:hover { background:#214b3c; }
+.fm-secondary { color:var(--fm-ink); background:var(--fm-panel); border-color:var(--fm-line); }
+.fm-secondary:hover { border-color:var(--fm-accent); }

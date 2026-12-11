@@ -70,9 +70,9 @@ export function FileDropzone({
           setIsDragging(false);
           handleIncoming(e.dataTransfer.files);
         }}
-        className={`rounded-xl border border-dashed transition-colors p-6 sm:p-8 text-center ${
+        className={`fm-dropzone rounded-xl border border-dashed transition-colors p-6 sm:p-8 text-center ${
           isDragging
-            ? 'border-red-600 bg-red-50/40 dark:bg-red-950/30'
+            ? 'fm-dropzone-active border-red-600 bg-red-50/40 dark:bg-red-950/30'
             : 'border-zinc-300 dark:border-zinc-700 bg-zinc-50/70 dark:bg-zinc-900/50 hover:border-zinc-400 dark:hover:border-zinc-600'
         }`}
       >
@@ -97,7 +97,7 @@ export function FileDropzone({
           <button
             type="button"
             onClick={() => inputRef.current?.click()}
-            className="px-5 py-2.5 text-sm font-semibold text-white bg-red-600 rounded-lg hover:bg-red-700 transition-colors whitespace-nowrap"
+            className="px-5 py-2.5 text-sm font-semibold fm-primary rounded-lg transition-colors whitespace-nowrap"
           >
             {files.length > 0 && multiple ? 'Add More Files' : files.length > 0 ? replaceButtonLabel : buttonLabel}
           </button>

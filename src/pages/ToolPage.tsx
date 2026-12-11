@@ -187,7 +187,7 @@ export function ToolPage({ tool }: { tool: ToolSpec }) {
       {/* Primary Interactive Working Tool Workspace (Above the Fold) */}
       <section
         aria-label={`${tool.name} workspace`}
-        className="rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-[#0F1524] p-5 sm:p-8"
+        className="fm-workspace rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-[#0F1524] p-5 sm:p-8"
       >
         {renderWorkspace()}
 
