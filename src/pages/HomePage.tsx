@@ -37,6 +37,12 @@ const EXAM_PRESET_SLUGS = [
   'signature-resizer',
 ];
 
+const START_HERE = [
+  { slug: 'pdf-to-word', label: 'PDF to Word', description: 'Edit text from a digital PDF.' },
+  { slug: 'compress-pdf', label: 'Compress PDF', description: 'Make a PDF easier to send.' },
+  { slug: 'compress-image', label: 'Compress Image', description: 'Shrink a JPG, PNG or WebP.' },
+] as const;
+
 const QUICK_START_ITEMS = [
   { slug: 'edit-pdf', label: 'Edit PDF' },
   { slug: 'name-date-on-photo', label: 'Name & Date Photo' },
@@ -241,11 +247,30 @@ export function HomePage() {
                   {TOOLS.length} free utilities · PDF, OCR, Exam Pack, Resume &amp; Invoice, Bulk Batch · Zero uploads
                 </p>
                 <h1 className="mt-3 font-display text-3xl sm:text-5xl font-bold tracking-tight text-zinc-950 dark:text-zinc-50 leading-[1.08]">
-                  Free file tools that keep your files private.
+                  Convert and compress files privately.
                 </h1>
                 <p className="mt-4 text-base text-zinc-600 dark:text-zinc-400 leading-relaxed max-w-xl">
-                  Convert and compress files, edit PDFs, or prepare exam documents. Your files stay on your device.
+                  Turn a PDF into Word, shrink a photo or prepare documents for a form. Your files stay on your device.
                 </p>
+
+                <nav aria-label="Start with a file tool" className="mt-5 max-w-xl">
+                  <ul className="grid grid-cols-1 min-[420px]:grid-cols-3 gap-2">
+                    {START_HERE.map((item) => (
+                      <li key={item.slug}>
+                        <Link
+                          to={`/${item.slug}`}
+                          className="fm-secondary group flex h-full items-start justify-between gap-1.5 rounded-xl border px-3 py-2.5"
+                        >
+                          <div>
+                            <span className="block text-sm font-semibold">{item.label}</span>
+                            <span className="fm-muted-copy mt-0.5 block text-xs leading-snug">{item.description}</span>
+                          </div>
+                          <ArrowRight className="fm-muted-copy mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </nav>
 
                 {/* Instant Jump Search Bar with Live Dropdown Suggestions */}
                 <form

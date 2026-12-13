@@ -596,7 +596,7 @@ const TOOL_SEEDS: ToolSeed[] = [
       },
       {
         question: 'Can it convert scanned image-only PDFs to Word?',
-        answer: 'This converter works best on PDFs with selectable digital text. Scanned image-only PDFs contain no embedded text layer, so extracted text may be empty until OCR is applied.',
+        answer: 'Use PDF to Word when you can highlight individual words in the PDF. If the pages are images, use our English or Hindi PDF OCR tool to recognise the text and download it as a Word file. Review the result for OCR errors.',
       },
       {
         question: 'Will the downloaded Word file open in Microsoft Word and Google Docs?',
@@ -607,7 +607,7 @@ const TOOL_SEEDS: ToolSeed[] = [
         answer: 'Paragraph flow, headings, and page breaks are preserved cleanly. For heavy tabular spreadsheets inside PDFs, try our dedicated PDF to Excel converter for cell-by-cell alignment.',
       },
     ],
-    relatedSlugs: ['word-to-pdf', 'pdf-to-excel', 'pdf-to-text', 'compress-pdf'],
+    relatedSlugs: ['pdf-to-text-ocr', 'word-to-pdf', 'pdf-to-excel', 'pdf-to-text', 'compress-pdf'],
   },
   {
     slug: 'pdf-to-excel',
