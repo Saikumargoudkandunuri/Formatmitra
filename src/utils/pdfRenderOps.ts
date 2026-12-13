@@ -2,7 +2,7 @@ import * as pdfjsLib from 'pdfjs-dist';
 import pdfWorkerUrl from 'pdfjs-dist/build/pdf.worker.min.mjs?url';
 import { PDFDocument } from 'pdf-lib';
 import JSZip from 'jszip';
-import { Document, Packer, Paragraph, HeadingLevel, TextRun, PageBreak } from 'docx';
+import { exportPdfTextToDocx } from './pdfWordExport';
 import * as XLSX from 'xlsx';
 import PptxGenJS from 'pptxgenjs';
 import mammoth from 'mammoth';
@@ -482,59 +482,8 @@ export async function extractStructuredPdfPages(bytes: Uint8Array): Promise<Extr
 export async function pdfToWordDocxLocal(
   bytes: Uint8Array,
   opts: { includePageBreaks?: boolean; detectHeadings?: boolean } = {}
-): Promise<{ blob: Blob; wordCount: number; pageCount: number }> {
-  const pages = await extractStructuredPdfPages(bytes);
-  const allFontSizes = pages.flatMap((p) => p.lines.map((l) => l.fontSize));
-  const sortedFonts = [...allFontSizes].sort((a, b) => a - b);
-  const medianFont = sortedFonts[Math.floor(sortedFonts.length / 2)] || 11;
-
-  const children: Paragraph[] = [];
-  let wordCount = 0;
-
-  pages.forEach((page, pIdx) => {
-    for (const line of page.lines) {
-      if (!line.text) continue;
-      wordCount += line.text.split(/\s+/).filter(Boolean).length;
-
-      const isH1 = opts.detectHeadings !== false && line.fontSize >= medianFont * 1.45;
-      const isH2 = opts.detectHeadings !== false && !isH1 && line.fontSize >= medianFont * 1.18;
-
-      children.push(
-        new Paragraph({
-          heading: isH1 ? HeadingLevel.HEADING_1 : isH2 ? HeadingLevel.HEADING_2 : undefined,
-          spacing: { after: isH1 ? 180 : isH2 ? 120 : 80 },
-          children: [
-            new TextRun({
-              text: line.text,
-              bold: isH1 || isH2,
-              size: Math.round(Math.max(18, Math.min(44, line.fontSize * 1.9))),
-            }),
-          ],
-        })
-      );
-    }
-    if (opts.includePageBreaks !== false && pIdx < pages.length - 1) {
-      children.push(new Paragraph({ children: [new PageBreak()] }));
-    }
-  });
-
-  if (children.length === 0) {
-    children.push(
-      new Paragraph({
-        children: [
-          new TextRun({
-            text: 'No selectable text layer was detected in this PDF (it may be an image-only scan).',
-          }),
-        ],
-      })
-    );
-  }
-
-  const doc = new Document({
-    sections: [{ properties: {}, children }],
-  });
-  const blob = await Packer.toBlob(doc);
-  return { blob, wordCount, pageCount: pages.length };
+) {
+  return exportPdfTextToDocx(await extractStructuredPdfPages(bytes), opts);
 }
 
 export async function pdfToExcelXlsxLocal(

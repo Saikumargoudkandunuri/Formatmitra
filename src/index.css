@@ -79,6 +79,7 @@ html, .fm-app { background: var(--fm-paper); color: var(--fm-ink); }
   border-color: var(--fm-line);
 }
 .fm-hero h1 { color: var(--fm-ink); max-width: 18ch; }
+.fm-muted-copy { color: var(--fm-muted); }
 .fm-kicker { color: var(--fm-muted); line-height: 1.55; }
 .fm-finder, .fm-workspace, .fm-tool-card {
   background: var(--fm-panel);

@@ -63,6 +63,7 @@ import {
   createSampleImageFile,
 } from '../../utils/sampleFiles';
 import { useAppState } from '../../context/AppStateContext';
+import { PdfWithoutSelectableTextError } from '../../utils/pdfWordExport';
 
 async function fileToImageItem(
   file: File
@@ -107,6 +108,7 @@ export function PdfStandardWorkspace({ tool }: { tool: ToolSpec }) {
   const [processing, setProcessing] = useState(false);
   const [progress, setProgress] = useState(0);
   const [error, setError] = useState<string | null>(null);
+  const [offerPdfOcr, setOfferPdfOcr] = useState(false);
   const [result, setResult] = useState<ProcessedOutput | null>(null);
 
   // Split / Extract / Delete options
@@ -243,6 +245,7 @@ export function PdfStandardWorkspace({ tool }: { tool: ToolSpec }) {
     setFirstPagePreview(null);
     setResult(null);
     setError(null);
+    setOfferPdfOcr(false);
     setProgress(0);
     setRenderedGallery([]);
     setDiffResult(null);
@@ -301,6 +304,7 @@ export function PdfStandardWorkspace({ tool }: { tool: ToolSpec }) {
   const handleLoadSample = async () => {
     setLoadingSample(true);
     setError(null);
+    setOfferPdfOcr(false);
     try {
       if (tool.slug === 'word-to-pdf') {
         setFiles([await createSampleDocxFile()]);
@@ -337,6 +341,7 @@ export function PdfStandardWorkspace({ tool }: { tool: ToolSpec }) {
     setProcessing(true);
     setProgress(8);
     setError(null);
+    setOfferPdfOcr(false);
     setRenderedGallery([]);
     setDiffResult(null);
 
@@ -640,7 +645,9 @@ export function PdfStandardWorkspace({ tool }: { tool: ToolSpec }) {
             blob: res.blob,
             filename: `${base}.docx`,
             originalBytes: bytes.byteLength,
-            summaryNote: `Extracted ${res.wordCount} words across ${res.pageCount} page(s) into a native .docx file.`,
+            summaryNote: res.pagesWithoutText
+              ? `Extracted ${res.wordCount} words. ${res.pagesWithoutText} of ${res.pageCount} pages had no selectable text; if those pages are scanned, use PDF OCR for their text.`
+              : `Extracted ${res.wordCount} words across ${res.pageCount} page(s) into an editable .docx file.`,
           });
           break;
         }
@@ -836,6 +843,7 @@ export function PdfStandardWorkspace({ tool }: { tool: ToolSpec }) {
           throw new Error(`Unsupported tool slug: ${tool.slug}`);
       }
     } catch (err) {
+      setOfferPdfOcr(err instanceof PdfWithoutSelectableTextError);
       setError(err instanceof Error ? err.message : 'Something went wrong processing your file.');
     } finally {
       setProcessing(false);
@@ -1064,6 +1072,11 @@ export function PdfStandardWorkspace({ tool }: { tool: ToolSpec }) {
       {error && (
         <div role="alert" className="rounded-lg border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-800">
           {error}
+          {offerPdfOcr && (
+            <Link to="/pdf-to-text-ocr" className="ml-2 font-semibold underline underline-offset-2">
+              Open PDF OCR
+            </Link>
+          )}
         </div>
       )}
 

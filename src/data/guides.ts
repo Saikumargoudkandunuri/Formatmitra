@@ -67,8 +67,8 @@ export const GUIDES: GuideArticle[] = [
     publishedDate: 'December 2026',
     image: '/src/assets/images/privacy_local_workspace_1796733055899.jpg',
     imageAlt: 'Minimalist studio desk with white paper documents, laptop, and crimson geometric bookmark',
-    excerpt: 'Traditional online converters upload your contracts and resumes to remote cloud servers. Discover how local browser conversion eliminates privacy risk.',
-    relatedToolSlugs: ['pdf-to-word', 'word-to-pdf', 'redact-pdf', 'compare-pdf'],
+    excerpt: 'Traditional online converters upload your contracts and resumes to remote cloud servers. Learn how to convert a text PDF in your browser and when a scan needs OCR instead.',
+    relatedToolSlugs: ['pdf-to-word', 'pdf-to-text-ocr', 'word-to-pdf', 'redact-pdf', 'compare-pdf'],
     sections: [
       {
         heading: 'The hidden cost of cloud-based PDF converters',
@@ -80,13 +80,13 @@ export const GUIDES: GuideArticle[] = [
         heading: 'How browser-local PDF to Word works on FormatMitra',
         paragraphs: [
           'FormatMitra loads lightweight PDF parsing and OpenXML document builders directly into your browser tab. When you select a PDF, text lines, coordinates, and font sizes are read in local RAM and packaged directly into a standard .docx file.',
-          'You can even disconnect your internet after the page loads and watch the conversion complete identically—proving zero network transmission.',
+          'The page and its conversion components must load first. Your file is processed on your device rather than uploaded to a conversion server.',
         ],
       },
       {
         heading: 'Tips for the cleanest Word conversion results',
         paragraphs: [
-          'Digital PDFs created from Word, Google Docs, or browser print dialogs convert with clean paragraph flow and detected headings. If your PDF is primarily tabular financial data, use PDF to Excel instead for cell-by-cell spreadsheet structure.',
+          'Try selecting and copying a few words in the PDF first. If you can select text, use PDF to Word. If you can only select the whole page as an image, use PDF OCR for English or Hindi scans and review the recognised text before saving as Word.',
         ],
       },
     ],
