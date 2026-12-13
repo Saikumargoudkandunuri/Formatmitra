@@ -46,5 +46,3 @@
 /privacy /privacy-policy 301
 /tools /#tool-directory 301
 
-# SPA fallback for all dedicated tool pages
-/* /index.html 200
